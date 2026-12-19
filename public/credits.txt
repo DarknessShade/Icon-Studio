@@ -1,0 +1,371 @@
+Akar Icons (akar-icons) — 457 bundled icons
+Author: Arturo Wibawa — https://github.com/artcoholic/akar-icons
+License: MIT (MIT) — https://github.com/artcoholic/akar-icons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/akar-icons/
+
+Ant Design (ant-design) — 848 bundled icons
+Author: HeskeyBaozi — https://github.com/ant-design/ant-design-icons
+License: MIT (MIT) — https://github.com/ant-design/ant-design-icons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/ant-design/
+
+Arcticons (arcticons) — 16063 bundled icons
+Author: Donnnno — https://github.com/Arcticons-Team/Arcticons
+License: CC BY-SA 4.0 (CC-BY-SA-4.0) — https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/arcticons/
+
+Bi (bi) — 2082 bundled icons
+Author: The Bootstrap Authors — https://github.com/twbs/icons
+License: MIT (MIT) — https://github.com/twbs/icons/blob/main/LICENSE.md
+Source metadata: https://icon-sets.iconify.design/bi/
+
+Boxicons (boxicons) — 3768 bundled icons
+Author: Boxicons — https://github.com/box-icons/boxicons-core
+License: MIT (MIT) — https://github.com/box-icons/boxicons-core/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/boxicons/
+
+Brandico (brandico) — 45 bundled icons
+Author: Fontello — https://github.com/fontello/brandico.font
+License: CC BY SA (CC-BY-SA-3.0) — https://creativecommons.org/licenses/by-sa/3.0/legalcode
+Source metadata: https://icon-sets.iconify.design/brandico/
+
+Carbon (carbon) — 2788 bundled icons
+Author: IBM — https://github.com/carbon-design-system/carbon/tree/main/packages/icons
+License: Apache 2.0 (Apache-2.0) — https://www.apache.org/licenses/LICENSE-2.0
+Source metadata: https://icon-sets.iconify.design/carbon/
+
+Clarity (clarity) — 1104 bundled icons
+Author: VMware — https://github.com/vmware/clarity
+License: MIT (MIT) — https://github.com/vmware/clarity-assets/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/clarity/
+
+Codicon (codicon) — 665 bundled icons
+Author: Microsoft Corporation — https://github.com/microsoft/vscode-codicons
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/codicon/
+
+Coolicons (coolicons) — 28770 bundled icons
+Author: Kryston Schwarze — https://github.com/krystonschwarze/coolicons
+License: MIT (MIT) — https://github.com/krystonschwarze/coolicons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/coolicons/
+
+Devicon (devicon) — 1243 bundled icons
+Author: konpa — https://github.com/devicons/devicon/tree/master
+License: MIT (MIT) — https://github.com/devicons/devicon/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/devicon/
+
+Emojione (emojione) — 1815 bundled icons
+Author: Emoji One — https://github.com/EmojiTwo/emojitwo
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/emojione/
+
+Ep (ep) — 293 bundled icons
+Author: Element Plus — https://github.com/element-plus/element-plus-icons
+License: MIT (MIT) — https://github.com/element-plus/element-plus-icons/blob/main/packages/svg/package.json
+Source metadata: https://icon-sets.iconify.design/ep/
+
+Eva (eva) — 489 bundled icons
+Author: Akveo — https://github.com/akveo/eva-icons/
+License: MIT (MIT) — https://github.com/akveo/eva-icons/blob/master/LICENSE.txt
+Source metadata: https://icon-sets.iconify.design/eva/
+
+Fa (fa) — 649 bundled icons
+Author: Dave Gandy — https://github.com/FortAwesome/Font-Awesome/tree/fa-4
+License: Open Font License (OFL-1.1) — https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL
+Source metadata: https://icon-sets.iconify.design/fa/
+
+Fa6 Brands (fa6-brands) — 495 bundled icons
+Author: Dave Gandy — https://github.com/FortAwesome/Font-Awesome
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/fa6-brands/
+
+Fa6 Regular (fa6-regular) — 164 bundled icons
+Author: Dave Gandy — https://github.com/FortAwesome/Font-Awesome
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/fa6-regular/
+
+Fa6 Solid (fa6-solid) — 1407 bundled icons
+Author: Dave Gandy — https://github.com/FortAwesome/Font-Awesome
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/fa6-solid/
+
+Feather (feather) — 286 bundled icons
+Author: Cole Bemis / Feather Contributors — https://github.com/feathericons/feather
+License: MIT (MIT) — https://github.com/feathericons/feather/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/feather/
+
+File Icons (file-icons) — 930 bundled icons
+Author: John Gardner — https://github.com/file-icons/icons
+License: ISC (ISC) — https://github.com/file-icons/icons/blob/master/LICENSE.md
+Source metadata: https://icon-sets.iconify.design/file-icons/
+
+Flat Color Icons (flat-color-icons) — 327 bundled icons
+Author: Icons8 — https://github.com/icons8/flat-Color-icons
+License: MIT (MIT) — https://opensource.org/license/mit/
+Source metadata: https://icon-sets.iconify.design/flat-color-icons/
+
+Flowbite (flowbite) — 804 bundled icons
+Author: Themesberg — https://github.com/themesberg/flowbite-icons
+License: MIT (MIT) — https://github.com/themesberg/flowbite-icons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/flowbite/
+
+Fluent (fluent) — 20700 bundled icons
+Author: Microsoft Corporation — https://github.com/microsoft/fluentui-system-icons
+License: MIT (MIT) — https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/fluent/
+
+Fluent Emoji Flat (fluent-emoji-flat) — 3145 bundled icons
+Author: Microsoft Corporation — https://github.com/microsoft/fluentui-emoji
+License: MIT (MIT) — https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/fluent-emoji-flat/
+
+Game Icons (game-icons) — 4134 bundled icons
+Author: GameIcons — https://github.com/game-icons/icons
+License: CC BY 3.0 (CC-BY-3.0) — https://creativecommons.org/licenses/by/3.0/legalcode
+Source metadata: https://icon-sets.iconify.design/game-icons/
+
+Gg (gg) — 704 bundled icons
+Author: Astrit — https://github.com/astrit/css.gg
+License: MIT (MIT) — https://github.com/astrit/css.gg/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/gg/
+
+Gravity Ui (gravity-ui) — 815 bundled icons
+Author: YANDEX LLC — https://github.com/gravity-ui/icons/
+License: MIT (MIT) — https://github.com/gravity-ui/icons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/gravity-ui/
+
+Grommet Icons (grommet-icons) — 637 bundled icons
+Author: Grommet — https://github.com/grommet/grommet-icons
+License: Apache 2.0 (Apache-2.0) — https://www.apache.org/licenses/LICENSE-2.0
+Source metadata: https://icon-sets.iconify.design/grommet-icons/
+
+Healthicons (healthicons) — 2791 bundled icons
+Author: Resolve to Save Lives — https://github.com/resolvetosavelives/healthicons
+License: MIT (MIT) — https://github.com/resolvetosavelives/healthicons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/healthicons/
+
+Heroicons (heroicons) — 1288 bundled icons
+Author: Refactoring UI Inc — https://github.com/tailwindlabs/heroicons
+License: MIT (MIT) — https://github.com/tailwindlabs/heroicons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/heroicons/
+
+Hugeicons (hugeicons) — 6139 bundled icons
+Author: Hugeicons — https://icon-sets.iconify.design/icon-sets/hugeicons/
+License: MIT (MIT) — https://opensource.org/license/mit/
+Source metadata: https://icon-sets.iconify.design/hugeicons/
+
+Ic (ic) — 10950 bundled icons
+Author: Material Design Authors — https://github.com/material-icons/material-icons
+License: Apache 2.0 (Apache-2.0) — https://github.com/material-icons/material-icons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/ic/
+
+Icon Park Outline (icon-park-outline) — 2653 bundled icons
+Author: ByteDance — https://github.com/bytedance/IconPark
+License: Apache 2.0 (Apache-2.0) — https://github.com/bytedance/IconPark/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/icon-park-outline/
+
+Icon Park Solid (icon-park-solid) — 1965 bundled icons
+Author: ByteDance — https://github.com/bytedance/IconPark
+License: Apache 2.0 (Apache-2.0) — https://github.com/bytedance/IconPark/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/icon-park-solid/
+
+Icon Park Twotone (icon-park-twotone) — 1942 bundled icons
+Author: ByteDance — https://github.com/bytedance/IconPark
+License: Apache 2.0 (Apache-2.0) — https://github.com/bytedance/IconPark/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/icon-park-twotone/
+
+Iconamoon (iconamoon) — 1781 bundled icons
+Author: Dariush Habibpour — https://github.com/dariushhpg1/IconaMoon
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/iconamoon/
+
+Iconaut (iconaut) — 7572 bundled icons
+Author: Iconaut — https://github.com/iconaut-design/icons
+License: MIT (MIT) — https://github.com/iconaut-design/icons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/iconaut/
+
+Iconmind (iconmind) — 31722 bundled icons
+Author: IconMind — https://github.com/Iconmind/iconmind
+License: MIT (MIT) — https://github.com/Iconmind/iconmind/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/iconmind/
+
+Iconoir (iconoir) — 1679 bundled icons
+Author: Luca Burgio — https://github.com/iconoir-icons/iconoir
+License: MIT (MIT) — https://github.com/iconoir-icons/iconoir/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/iconoir/
+
+Iconoven (iconoven) — 18236 bundled icons
+Author: Appic Marketing — https://iconoven.com/icons
+License: MIT (MIT) — https://opensource.org/license/mit/
+Source metadata: https://icon-sets.iconify.design/iconoven/
+
+Ion (ion) — 2358 bundled icons
+Author: Ben Sperry — https://github.com/ionic-team/ionicons
+License: MIT (MIT) — https://github.com/ionic-team/ionicons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/ion/
+
+Lets Icons (lets-icons) — 1530 bundled icons
+Author: Leonid Tsvetkov — https://www.figma.com/community/file/886554014393250663
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/lets-icons/
+
+Line Md (line-md) — 1233 bundled icons
+Author: Vjacheslav Trushkin — https://github.com/cyberalien/line-md
+License: MIT (MIT) — https://github.com/cyberalien/line-md/blob/main/license.txt
+Source metadata: https://icon-sets.iconify.design/line-md/
+
+Lineicons (lineicons) — 960 bundled icons
+Author: Lineicons — https://github.com/LineiconsHQ/Lineicons
+License: MIT (MIT) — https://github.com/LineiconsHQ/Lineicons/blob/main/LICENSE.md
+Source metadata: https://icon-sets.iconify.design/lineicons/
+
+Logos (logos) — 2266 bundled icons
+Author: Gil Barbara — https://github.com/gilbarbara/logos
+License: CC0 (CC0-1.0) — https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Source metadata: https://icon-sets.iconify.design/logos/
+
+Lucide (lucide) — 2293 bundled icons
+Author: Lucide Contributors — https://github.com/lucide-icons/lucide
+License: ISC (ISC) — https://github.com/lucide-icons/lucide/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/lucide/
+
+Majesticons (majesticons) — 1045 bundled icons
+Author: Gerrit Halfmann — https://github.com/halfmage/majesticons
+License: MIT (MIT) — https://github.com/halfmage/majesticons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/majesticons/
+
+Material Symbols (material-symbols) — 16542 bundled icons
+Author: Google — https://github.com/google/material-design-icons
+License: Apache 2.0 (Apache-2.0) — https://github.com/google/material-design-icons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/material-symbols/
+
+Material Symbols Light (material-symbols-light) — 16185 bundled icons
+Author: Google — https://github.com/google/material-design-icons
+License: Apache 2.0 (Apache-2.0) — https://github.com/google/material-design-icons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/material-symbols-light/
+
+Mdi (mdi) — 7638 bundled icons
+Author: Pictogrammers — https://github.com/Templarian/MaterialDesign
+License: Apache 2.0 (Apache-2.0) — https://github.com/Templarian/MaterialDesign/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/mdi/
+
+Mdi Light (mdi-light) — 304 bundled icons
+Author: Pictogrammers — https://github.com/Templarian/MaterialDesignLight
+License: Apache 2.0 (Apache-2.0) — https://www.apache.org/licenses/LICENSE-2.0
+Source metadata: https://icon-sets.iconify.design/mdi-light/
+
+Meteocons (meteocons) — 68 bundled icons
+Author: Bas Milius — https://github.com/basmilius/weather-icons
+License: MIT (MIT) — https://github.com/basmilius/weather-icons/blob/dev/LICENSE
+Source metadata: https://icon-sets.iconify.design/meteocons/
+
+Mingcute (mingcute) — 4542 bundled icons
+Author: MingCute Design — https://github.com/Richard9394/MingCute
+License: Apache 2.0 (Apache-2.0) — https://github.com/Richard9394/MingCute/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/mingcute/
+
+Nodo (nodo) — 5000 bundled icons
+Author: Nodo Icons — https://github.com/NodoIcons/nodoicons
+License: MIT (MIT) — https://github.com/NodoIcons/nodoicons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/nodo/
+
+Noto V1 (noto-v1) — 1473 bundled icons
+Author: Google Inc — https://github.com/googlefonts/noto-emoji
+License: Apache 2.0 (Apache-2.0) — https://github.com/googlefonts/noto-emoji/blob/main/svg/LICENSE
+Source metadata: https://icon-sets.iconify.design/noto-v1/
+
+Octicon (octicon) — 967 bundled icons
+Author: GitHub — https://github.com/primer/octicons/
+License: MIT (MIT) — https://github.com/primer/octicons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/octicon/
+
+Openmoji (openmoji) — 4248 bundled icons
+Author: OpenMoji — https://github.com/hfg-gmuend/openmoji
+License: CC BY-SA 4.0 (CC-BY-SA-4.0) — https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/openmoji/
+
+Oui (oui) — 443 bundled icons
+Author: OpenSearch Contributors — https://github.com/opensearch-project/oui
+License: Apache 2.0 (Apache-2.0) — https://github.com/opensearch-project/oui/blob/main/LICENSE.txt
+Source metadata: https://icon-sets.iconify.design/oui/
+
+Ph (ph) — 9161 bundled icons
+Author: Phosphor Icons — https://github.com/phosphor-icons/core
+License: MIT (MIT) — https://github.com/phosphor-icons/core/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/ph/
+
+Prime (prime) — 313 bundled icons
+Author: PrimeTek — https://github.com/primefaces/primeicons
+License: MIT (MIT) — https://github.com/primefaces/primeicons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/prime/
+
+Radix Icons (radix-icons) — 335 bundled icons
+Author: WorkOS — https://github.com/radix-ui/icons
+License: MIT (MIT) — https://github.com/radix-ui/icons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/radix-icons/
+
+Ri (ri) — 3229 bundled icons
+Author: Remix Design — https://github.com/cyberalien/RemixIcon
+License: Apache 2.0 (Apache-2.0) — https://github.com/cyberalien/RemixIcon/blob/master/License
+Source metadata: https://icon-sets.iconify.design/ri/
+
+Simple Icons (simple-icons) — 3751 bundled icons
+Author: Simple Icons Collaborators — https://github.com/simple-icons/simple-icons
+License: CC0 1.0 (CC0-1.0) — https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Source metadata: https://icon-sets.iconify.design/simple-icons/
+
+Solar (solar) — 10399 bundled icons
+Author: 480 Design — https://www.figma.com/community/file/1166831539721848736
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/solar/
+
+Streamline (streamline) — 3933 bundled icons
+Author: Streamline — https://github.com/webalys-hq/streamline-vectors
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/streamline/
+
+Streamline Flex (streamline-flex) — 1499 bundled icons
+Author: Streamline — https://github.com/webalys-hq/streamline-vectors
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/streamline-flex/
+
+Streamline Freehand (streamline-freehand) — 1000 bundled icons
+Author: Streamline — https://github.com/webalys-hq/streamline-vectors
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/streamline-freehand/
+
+Tabler (tabler) — 7056 bundled icons
+Author: Paweł Kuna — https://github.com/tabler/tabler-icons
+License: MIT (MIT) — https://github.com/tabler/tabler-icons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/tabler/
+
+Teenyicons (teenyicons) — 1200 bundled icons
+Author: smhmd — https://github.com/teenyicons/teenyicons
+License: MIT (MIT) — https://github.com/teenyicons/teenyicons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/teenyicons/
+
+Twemoji (twemoji) — 4125 bundled icons
+Author: Twitter — https://github.com/jdecked/twemoji
+License: CC BY 4.0 (CC-BY-4.0) — https://creativecommons.org/licenses/by/4.0/legalcode
+Source metadata: https://icon-sets.iconify.design/twemoji/
+
+Uil (uil) — 1216 bundled icons
+Author: Iconscout — https://github.com/Iconscout/unicons
+License: Apache 2.0 (Apache-2.0) — https://github.com/Iconscout/unicons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/uil/
+
+Uix (uix) — 23322 bundled icons
+Author: MD Rakib Shekh — https://github.com/mdrakibshekh/uix-icons
+License: MIT (MIT) — https://github.com/mdrakibshekh/uix-icons/blob/main/LICENSE
+Source metadata: https://icon-sets.iconify.design/uix/
+
+Vaadin (vaadin) — 636 bundled icons
+Author: Vaadin — https://github.com/vaadin/web-components
+License: Apache 2.0 (Apache-2.0) — https://www.apache.org/licenses/LICENSE-2.0
+Source metadata: https://icon-sets.iconify.design/vaadin/
+
+Vscode Icons (vscode-icons) — 1656 bundled icons
+Author: Roberto Huertas — https://github.com/vscode-icons/vscode-icons
+License: MIT (MIT) — https://github.com/vscode-icons/vscode-icons/blob/master/LICENSE
+Source metadata: https://icon-sets.iconify.design/vscode-icons/
+
+MIT at the project root applies only to original Icon Studio code, not these icon sets, fonts, dependencies, or trademarks. See THIRD_PARTY_NOTICES.md.
