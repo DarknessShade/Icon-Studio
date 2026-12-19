@@ -1,5 +1,9 @@
 # Icon Studio — SVG Icon Library & Editor
 
+<p align="center">
+  <img src="./public/icon-studio-banner.svg" alt="Icon Studio" width="100%">
+</p>
+
 **Icon Studio** is a static web app for searching, customizing, and exporting SVG icons. Its local catalog contains **326,271 icons from 74 collections**. Everything runs in the browser, with no backend.
 
 > **Licensing:** The root `LICENSE` (MIT) covers only Icon Studio's original code. It does not license third-party icons, fonts, dependencies, or trademarks. See [Licenses and attributions](#licenses-and-attributions).
