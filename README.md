@@ -1,7 +1,9 @@
 # Icon Studio — SVG Icon Library & Editor
 
 <p align="center">
-  <img src="./public/icon-studio-banner.svg" alt="Icon Studio" width="100%">
+  <a href="https://darknessshade.github.io/Icon-Studio/">
+    <img src="./public/icon-studio-banner.svg" alt="Icon Studio" width="100%">
+  </a>
 </p>
 
 **Icon Studio** is a static web app for searching, customizing, and exporting SVG icons. Its local catalog contains **326,271 icons from 74 collections**. Everything runs in the browser, with no backend.
